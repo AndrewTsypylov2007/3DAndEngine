@@ -1,119 +1,47 @@
-# ==============================================================================
-# 1. СКОМПИЛИРОВАННЫЕ БИНАРНИКИ, ДИРЕКТОРИИ СБОРКИ И АРТЕФАКТЫ (C++ / CMake)
-# ==============================================================================
-build/
-build-*/
-cmake-build-*/
-bin/
-lib/
-dist/
-out/
-x64/
-x86/
-ARM/
-ARM64/
-Debug/
-Release/
-RelWithDebInfo/
-MinSizeRel/
-Testing/
-compile_commands.json
+# CMake build output
+/build/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/compile_commands.json
 
-# Бинарные исполняемые файлы, динамические и статические библиотеки
-*.exe
-*.out
-*.app
-*.dll
-*.so
-*.dylib
-*.lib
-*.a
-*.pyd
-
-# Промежуточные объектные файлы и дампы компиляторов
-*.obj
+# Compiled binaries and libraries
 *.o
-*.pch
-*.ipch
-*.ilk
-*.pdb
-*.idb
-*.exp
-*.dSYM/
-*.res
-*.tlog
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.app/
 
-# ==============================================================================
-# 2. СРЕДЫ РАЗРАБОТКИ (Visual Studio, MSVC, CLion, VS Code, Xcode)
-# ==============================================================================
-# Visual Studio
+# IDE / editor files
 .vs/
+.idea/
+.vscode/
 *.user
 *.suo
-*.userosscache
 *.sln.docstates
-*.VC.db
-*.VC.opendb
 
-# Внимание: если вы генерируете .sln/.vcxproj через CMake, они не нужны в Git:
-*.sln
-*.vcxproj
-*.vcxproj.filters
-*.vcxproj.user
-
-# Visual Studio Code
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-*.code-workspace
-
-# CLion / JetBrains IDEs
-.idea/
-cmake-build-debug/
-cmake-build-release/
-
-# Xcode & macOS метаданные
+# OS-generated files
 .DS_Store
-*.xcodeproj/
-*.xcworkspace/
+Thumbs.db
+Desktop.ini
 
-# ==============================================================================
-# 3. МЕНЕДЖЕРЫ ПАКЕТОВ И ДЕПЕНДЕНСИ (vcpkg / Conan / CPM)
-# ==============================================================================
-vcpkg_installed/
-vcpkg/
-.vcpkg/
-conan/
-conan.lock
-
-# ==============================================================================
-# 4. ЛОКАЛЬНЫЕ КОНФИГУРАЦИИ, СЕЙВЫ И ЛОГИ РАНТАЙМА
-# ==============================================================================
-# Локальные конфиги, создаваемые движком в рантайме
-config.json
+# Logs and temporary files
 *.log
 *.tmp
 *.bak
-crashdump*.dmp
-*.core
+*.swp
+*.swo
 
-# Директории рантайма (если они создаются локально)
-bin/plugins/*
-!bin/plugins/.gitkeep
-bin/shaders/*
-!bin/shaders/.gitkeep
-bin/assets/*
-!bin/assets/.gitkeep
-bin/configs/*
-!bin/configs/.gitkeep
-
-# ==============================================================================
-# 5. РЕЛИЗНЫЕ АРХИВЫ И ДИСТРИБУТИВЫ SDK
-# ==============================================================================
-*.zip
-*.tar.gz
-*.7z
-*.rar
-3DAndEngine-SDK-*.zip
+# Test / coverage output
+Testing/
+CTestTestfile.cmake
+coverage/
+*.gcda
+*.gcno
