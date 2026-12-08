@@ -52,7 +52,7 @@ else()
         -Wno-unused-variable -Wno-unused-parameter
     )
     if(CMAKE_BUILD_TYPE STREQUAL "Release")
-        add_compile_options(-O3 -march=native)
+        add_compile_options(-O3)
     endif()
 endif()
 
